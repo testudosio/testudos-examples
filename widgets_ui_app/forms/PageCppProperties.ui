@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>PageCppProperties</class>
+ <widget class="QScrollArea" name="pageCppProperties">
+  <property name="widgetResizable">
+   <bool>true</bool>
+  </property>
+  <widget class="QWidget" name="pageCppPropertiesContents">
+   <layout class="QVBoxLayout" name="pageCppPropertiesLayout">
+    <property name="alignment">
+     <set>Qt::AlignTop</set>
+    </property>
+    <item>
+     <widget class="QWidget" name="cObjectPropertiesAndMethodsInOneSectionSection">
+      <layout class="QVBoxLayout" name="cObjectPropertiesAndMethodsInOneSectionLayout">
+       <property name="leftMargin">
+        <number>9</number>
+       </property>
+       <property name="topMargin">
+        <number>9</number>
+       </property>
+       <property name="rightMargin">
+        <number>9</number>
+       </property>
+       <property name="bottomMargin">
+        <number>9</number>
+       </property>
+         <item>
+          <widget class="QLabel" name="cObjectPropertiesAndMethodsInOneSectionSectionTitle">
+           <property name="text">
+            <string>C++ object properties and methods in one section</string>
+           </property>
+           <property name="styleSheet">
+            <string>color: #1f2a44; font-weight: bold;</string>
+           </property>
+          </widget>
+         </item>
+       <item>
+        <widget class="QLabel" name="cObjectPropertiesAndMethodsInOneSectionDescription">
+         <property name="text">
+          <string>Calls executed from tests: customProperty set, add(2, 3), concat(&quot;foo&quot;, &quot;bar&quot;), and passing an object parameter.</string>
+         </property>
+         <property name="wordWrap">
+          <bool>true</bool>
+         </property>
+         <property name="styleSheet">
+          <string>color: #4f5d75;</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="cppCustomPropertyHint">
+         <property name="text">
+          <string>Test action: cppExposedObject.customProperty = ...</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLineEdit" name="cppExposedObjectCustomPropertyField">
+         <property name="placeholderText">
+          <string>cppExposedObject.customProperty result here</string>
+         </property>
+         <property name="styleSheet">
+          <string>color: #7b8ba3</string>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>420</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>420</width>
+           <height>16777215</height>
+          </size>
+         </property>
+         <property name="enabled">
+          <bool>false</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="cppAddHint">
+         <property name="text">
+          <string>Test action: cppExposedObject.add(2, 3)</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLineEdit" name="cppExposedObjectAddResultField">
+         <property name="placeholderText">
+          <string>add() result appears here</string>
+         </property>
+         <property name="styleSheet">
+          <string>color: #7b8ba3</string>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>420</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>420</width>
+           <height>16777215</height>
+          </size>
+         </property>
+         <property name="enabled">
+          <bool>false</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="cppConcatHint">
+         <property name="text">
+          <string>Test action: cppExposedObject.concat(&quot;foo&quot;, &quot;bar&quot;)</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLineEdit" name="cppExposedObjectConcatResultField">
+         <property name="placeholderText">
+          <string>concat(foo, bar) result appears here</string>
+         </property>
+         <property name="styleSheet">
+          <string>color: #7b8ba3</string>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>420</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>420</width>
+           <height>16777215</height>
+          </size>
+         </property>
+         <property name="enabled">
+          <bool>false</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="cppTargetHint">
+         <property name="text">
+          <string>Test action: cppExposedObject.setTarget(&lt;Object&gt;)</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QWidget" name="cppTargetParamObject">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>0</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="visible">
+          <bool>false</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLineEdit" name="cppExposedObjectLastTargetNameLabel">
+         <property name="placeholderText">
+          <string/>
+         </property>
+         <property name="styleSheet">
+          <string>color: #7b8ba3</string>
+         </property>
+         <property name="text">
+          <string>cppExposedObject.lastTargetName: </string>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>420</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>420</width>
+           <height>16777215</height>
+          </size>
+         </property>
+         <property name="enabled">
+          <bool>false</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLineEdit" name="cppExposedObjectLastTargetAddressLabel">
+         <property name="placeholderText">
+          <string/>
+         </property>
+         <property name="styleSheet">
+          <string>color: #7b8ba3</string>
+         </property>
+         <property name="text">
+          <string>cppExposedObject.lastTargetAddress: </string>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>420</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>420</width>
+           <height>16777215</height>
+          </size>
+         </property>
+         <property name="enabled">
+          <bool>false</bool>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

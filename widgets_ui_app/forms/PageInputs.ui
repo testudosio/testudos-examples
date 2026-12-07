@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>PageInputs</class>
+ <widget class="QScrollArea" name="pageInputs">
+  <property name="widgetResizable">
+   <bool>true</bool>
+  </property>
+  <widget class="QWidget" name="pageInputsContents">
+   <layout class="QVBoxLayout" name="pageInputsLayout">
+    <property name="alignment">
+     <set>Qt::AlignTop</set>
+    </property>
+    <item>
+     <widget class="QWidget" name="inputFieldsAndFocusSection">
+      <layout class="QVBoxLayout" name="inputFieldsAndFocusLayout">
+       <property name="leftMargin">
+        <number>9</number>
+       </property>
+       <property name="topMargin">
+        <number>9</number>
+       </property>
+       <property name="rightMargin">
+        <number>9</number>
+       </property>
+       <property name="bottomMargin">
+        <number>9</number>
+       </property>
+         <item>
+          <widget class="QLabel" name="inputFieldsAndFocusSectionTitle">
+           <property name="text">
+            <string>Input fields and focus</string>
+           </property>
+           <property name="styleSheet">
+            <string>color: #1f2a44; font-weight: bold;</string>
+           </property>
+          </widget>
+         </item>
+       <item>
+        <widget class="QLabel" name="inputFieldsAndFocusDescription">
+         <property name="text">
+          <string>Tests type text and verify focus changes. Ctrl+A, Ctrl+X from one field, Ctrl+V into another.</string>
+         </property>
+         <property name="wordWrap">
+          <bool>true</bool>
+         </property>
+         <property name="styleSheet">
+          <string>color: #4f5d75;</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLineEdit" name="mainTextField">
+         <property name="placeholderText">
+          <string>Main text</string>
+         </property>
+         <property name="styleSheet">
+          <string>color: #7b8ba3</string>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>420</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>420</width>
+           <height>16777215</height>
+          </size>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLineEdit" name="secondaryTextField">
+         <property name="placeholderText">
+          <string>Secondary text</string>
+         </property>
+         <property name="styleSheet">
+          <string>color: #7b8ba3</string>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>420</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>420</width>
+           <height>16777215</height>
+          </size>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLineEdit" name="textInput">
+         <property name="placeholderText">
+          <string>Ctrl+A, Ctrl+X source field</string>
+         </property>
+         <property name="styleSheet">
+          <string>color: #7b8ba3</string>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>420</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>420</width>
+           <height>16777215</height>
+          </size>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLineEdit" name="textPasteInput">
+         <property name="placeholderText">
+          <string>Ctrl+V target field</string>
+         </property>
+         <property name="styleSheet">
+          <string>color: #7b8ba3</string>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>420</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>420</width>
+           <height>16777215</height>
+          </size>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="textInputValueLabel">
+         <property name="text">
+          <string>TextInput value: </string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="pasteInputValueLabel">
+         <property name="text">
+          <string>Paste target value: </string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="activeFocusObjectNameLabel">
+         <property name="text">
+          <string>Active focus: &lt;none&gt;</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item>
+     <widget class="QWidget" name="disabledFieldsControlledFromTestsSection">
+      <layout class="QVBoxLayout" name="disabledFieldsControlledFromTestsLayout">
+       <property name="leftMargin">
+        <number>9</number>
+       </property>
+       <property name="topMargin">
+        <number>9</number>
+       </property>
+       <property name="rightMargin">
+        <number>9</number>
+       </property>
+       <property name="bottomMargin">
+        <number>9</number>
+       </property>
+         <item>
+          <widget class="QLabel" name="disabledFieldsControlledFromTestsSectionTitle">
+           <property name="text">
+            <string>Disabled fields controlled from tests</string>
+           </property>
+           <property name="styleSheet">
+            <string>color: #1f2a44; font-weight: bold;</string>
+           </property>
+          </widget>
+         </item>
+       <item>
+        <widget class="QLabel" name="disabledFieldsControlledFromTestsDescription">
+         <property name="text">
+          <string>This field is disabled in the UI, but tests can still set its value.</string>
+         </property>
+         <property name="wordWrap">
+          <bool>true</bool>
+         </property>
+         <property name="styleSheet">
+          <string>color: #4f5d75;</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLineEdit" name="rpcControlledField">
+         <property name="placeholderText">
+          <string>initial-disabled-value</string>
+         </property>
+         <property name="styleSheet">
+          <string>color: #7b8ba3</string>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>420</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>420</width>
+           <height>16777215</height>
+          </size>
+         </property>
+         <property name="enabled">
+          <bool>false</bool>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
