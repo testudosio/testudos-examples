@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ExtraWindow</class>
+ <widget class="QWidget" name="window">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>500</width>
+    <height>500</height>
+   </rect>
+  </property>
+  <layout class="QVBoxLayout" name="windowLayout">
+   <property name="alignment">
+    <set>Qt::AlignCenter</set>
+   </property>
+   <item>
+    <widget class="QLabel" name="buttonFontPixelSizeText">
+     <property name="text">
+      <string>Button pixel size: 10</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="testudos::examples::CustomButton" name="bigButton">
+     <property name="text">
+      <string>bigButton</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QPushButton" name="closeWindowButton">
+     <property name="text">
+      <string>close Window</string>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>testudos::examples::CustomButton</class>
+   <extends>QPushButton</extends>
+   <header>CustomWidgets.h</header>
+  </customwidget>
+ </customwidgets>
+ <resources/>
+ <connections>
+  <connection>
+   <sender>closeWindowButton</sender>
+   <signal>clicked()</signal>
+   <receiver>window</receiver>
+   <slot>close()</slot>
+  </connection>
+ </connections>
+</ui>

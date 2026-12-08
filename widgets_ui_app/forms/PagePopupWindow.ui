@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>PagePopupWindow</class>
+ <widget class="QScrollArea" name="pagePopupWindow">
+  <property name="widgetResizable">
+   <bool>true</bool>
+  </property>
+  <widget class="QWidget" name="pagePopupWindowContents">
+   <layout class="QVBoxLayout" name="pagePopupWindowLayout">
+    <property name="alignment">
+     <set>Qt::AlignTop</set>
+    </property>
+    <item>
+     <layout class="QHBoxLayout" name="rowLayout6">
+      <item>
+       <widget class="QPushButton" name="openPopupButton">
+        <property name="text">
+         <string>Open Popup</string>
+        </property>
+        <property name="minimumSize">
+         <size>
+          <width>120</width>
+          <height>0</height>
+         </size>
+        </property>
+        <property name="maximumSize">
+         <size>
+          <width>120</width>
+          <height>16777215</height>
+         </size>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="openWindowButton">
+        <property name="text">
+         <string>Open Window</string>
+        </property>
+        <property name="minimumSize">
+         <size>
+          <width>120</width>
+          <height>0</height>
+         </size>
+        </property>
+        <property name="maximumSize">
+         <size>
+          <width>120</width>
+          <height>16777215</height>
+         </size>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <spacer name="rowSpacer5">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+       </spacer>
+      </item>
+     </layout>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

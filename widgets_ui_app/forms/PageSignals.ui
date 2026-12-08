@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>PageSignals</class>
+ <widget class="QScrollArea" name="pageSignals">
+  <property name="widgetResizable">
+   <bool>true</bool>
+  </property>
+  <widget class="QWidget" name="pageSignalsContents">
+   <layout class="QVBoxLayout" name="pageSignalsLayout">
+    <property name="alignment">
+     <set>Qt::AlignTop</set>
+    </property>
+    <item>
+     <widget class="QWidget" name="testingSignalClickedSubscriptionSection">
+      <layout class="QVBoxLayout" name="testingSignalClickedSubscriptionLayout">
+       <property name="leftMargin">
+        <number>9</number>
+       </property>
+       <property name="topMargin">
+        <number>9</number>
+       </property>
+       <property name="rightMargin">
+        <number>9</number>
+       </property>
+       <property name="bottomMargin">
+        <number>9</number>
+       </property>
+         <item>
+          <widget class="QLabel" name="testingSignalClickedSubscriptionSectionTitle">
+           <property name="text">
+            <string>Testing signal clicked subscription</string>
+           </property>
+           <property name="styleSheet">
+            <string>color: #1f2a44; font-weight: bold;</string>
+           </property>
+          </widget>
+         </item>
+       <item>
+        <widget class="QLabel" name="testingSignalClickedSubscriptionDescription">
+         <property name="text">
+          <string>The test sets the subscription id and emits clicked() over RPC. The button stays disabled intentionally.</string>
+         </property>
+         <property name="wordWrap">
+          <bool>true</bool>
+         </property>
+         <property name="styleSheet">
+          <string>color: #4f5d75;</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLineEdit" name="signalSubscriptionIdField">
+         <property name="placeholderText">
+          <string>Subscription id from test</string>
+         </property>
+         <property name="styleSheet">
+          <string>color: #7b8ba3</string>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>420</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>420</width>
+           <height>16777215</height>
+          </size>
+         </property>
+         <property name="enabled">
+          <bool>false</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="signalTestButton">
+         <property name="text">
+          <string>Disabled signal source button</string>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>220</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>220</width>
+           <height>16777215</height>
+          </size>
+         </property>
+         <property name="enabled">
+          <bool>false</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="signalTestButtonClickCountLabel">
+         <property name="text">
+          <string>Clicked count: 0</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="signalEmissionCountLabel">
+         <property name="text">
+          <string>Signal emissions: 0</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

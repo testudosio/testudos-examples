@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="mainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1120</width>
+    <height>750</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Testudos Test App</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="centralLayout">
+    <item>
+     <widget class="QLabel" name="headerLabel">
+      <property name="text">
+       <string>Test app for E2E scenarios - tabbed layout</string>
+      </property>
+      <property name="font">
+       <font>
+        <bold>true</bold>
+       </font>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QTabWidget" name="mainTabBar">
+      <property name="currentIndex">
+       <number>0</number>
+      </property>
+      <widget class="testudos::examples::ButtonsClicksPage" name="pageButtonsClicks">
+       <attribute name="title">
+        <string>Buttons</string>
+       </attribute>
+      </widget>
+      <widget class="testudos::examples::SignalsPage" name="pageSignals">
+       <attribute name="title">
+        <string>Signals</string>
+       </attribute>
+      </widget>
+      <widget class="testudos::examples::InputsPage" name="pageInputs">
+       <attribute name="title">
+        <string>Inputs</string>
+       </attribute>
+      </widget>
+      <widget class="testudos::examples::ObjectSearchPage" name="pageObjectSearch">
+       <attribute name="title">
+        <string>Object Search</string>
+       </attribute>
+      </widget>
+      <widget class="testudos::examples::MouseAndDragPage" name="pageMouseAndDrag">
+       <attribute name="title">
+        <string>Mouse &amp;&amp; Drag</string>
+       </attribute>
+      </widget>
+      <widget class="testudos::examples::CppPropertiesPage" name="pageCppProperties">
+       <attribute name="title">
+        <string>C++ Objects</string>
+       </attribute>
+      </widget>
+      <widget class="testudos::examples::AutArgsPage" name="pageAutArgs">
+       <attribute name="title">
+        <string>AUT Args</string>
+       </attribute>
+      </widget>
+      <widget class="testudos::examples::PopupWindowPage" name="pagePopupWindow">
+       <attribute name="title">
+        <string>Popup &amp;&amp; Window</string>
+       </attribute>
+      </widget>
+      <widget class="testudos::examples::ListViewPage" name="pageListView">
+       <attribute name="title">
+        <string>List View</string>
+       </attribute>
+      </widget>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>testudos::examples::ButtonsClicksPage</class>
+   <extends>QScrollArea</extends>
+   <header>Pages.h</header>
+   <container>1</container>
+  </customwidget>
+  <customwidget>
+   <class>testudos::examples::SignalsPage</class>
+   <extends>QScrollArea</extends>
+   <header>Pages.h</header>
+   <container>1</container>
+  </customwidget>
+  <customwidget>
+   <class>testudos::examples::InputsPage</class>
+   <extends>QScrollArea</extends>
+   <header>Pages.h</header>
+   <container>1</container>
+  </customwidget>
+  <customwidget>
+   <class>testudos::examples::ObjectSearchPage</class>
+   <extends>QScrollArea</extends>
+   <header>Pages.h</header>
+   <container>1</container>
+  </customwidget>
+  <customwidget>
+   <class>testudos::examples::MouseAndDragPage</class>
+   <extends>QScrollArea</extends>
+   <header>Pages.h</header>
+   <container>1</container>
+  </customwidget>
+  <customwidget>
+   <class>testudos::examples::CppPropertiesPage</class>
+   <extends>QScrollArea</extends>
+   <header>Pages.h</header>
+   <container>1</container>
+  </customwidget>
+  <customwidget>
+   <class>testudos::examples::AutArgsPage</class>
+   <extends>QScrollArea</extends>
+   <header>Pages.h</header>
+   <container>1</container>
+  </customwidget>
+  <customwidget>
+   <class>testudos::examples::PopupWindowPage</class>
+   <extends>QScrollArea</extends>
+   <header>Pages.h</header>
+   <container>1</container>
+  </customwidget>
+  <customwidget>
+   <class>testudos::examples::ListViewPage</class>
+   <extends>QScrollArea</extends>
+   <header>Pages.h</header>
+   <container>1</container>
+  </customwidget>
+ </customwidgets>
+ <resources/>
+ <connections/>
+</ui>

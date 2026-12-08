@@ -1,0 +1,367 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>PageButtonsClicks</class>
+ <widget class="QScrollArea" name="pageButtonsClicks">
+  <property name="widgetResizable">
+   <bool>true</bool>
+  </property>
+  <widget class="QWidget" name="pageButtonsClicksContents">
+   <layout class="QVBoxLayout" name="pageButtonsClicksLayout">
+    <property name="alignment">
+     <set>Qt::AlignTop</set>
+    </property>
+    <item>
+     <widget class="QWidget" name="testing3ButtonClicksSection">
+      <layout class="QVBoxLayout" name="testing3ButtonClicksLayout">
+       <property name="leftMargin">
+        <number>9</number>
+       </property>
+       <property name="topMargin">
+        <number>9</number>
+       </property>
+       <property name="rightMargin">
+        <number>9</number>
+       </property>
+       <property name="bottomMargin">
+        <number>9</number>
+       </property>
+         <item>
+          <widget class="QLabel" name="testing3ButtonClicksSectionTitle">
+           <property name="text">
+            <string>Testing 3 button clicks</string>
+           </property>
+           <property name="styleSheet">
+            <string>color: #1f2a44; font-weight: bold;</string>
+           </property>
+          </widget>
+         </item>
+       <item>
+        <widget class="QLabel" name="testing3ButtonClicksDescription">
+         <property name="text">
+          <string>Click primary and secondary buttons and verify the visible click counters.</string>
+         </property>
+         <property name="wordWrap">
+          <bool>true</bool>
+         </property>
+         <property name="styleSheet">
+          <string>color: #4f5d75;</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="primaryButton">
+         <property name="text">
+          <string>primary</string>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>220</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>220</width>
+           <height>16777215</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string>background-color: green</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="primaryButtonClickCount">
+         <property name="text">
+          <string>Primary: 0</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="secondaryButton">
+         <property name="text">
+          <string>secondary</string>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>220</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>220</width>
+           <height>16777215</height>
+          </size>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="secondaryButtonClickCount">
+         <property name="text">
+          <string>Secondary: 0</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item>
+     <widget class="QWidget" name="coordinatesClickTargetSection">
+      <layout class="QVBoxLayout" name="coordinatesClickTargetLayout">
+       <property name="leftMargin">
+        <number>9</number>
+       </property>
+       <property name="topMargin">
+        <number>9</number>
+       </property>
+       <property name="rightMargin">
+        <number>9</number>
+       </property>
+       <property name="bottomMargin">
+        <number>9</number>
+       </property>
+         <item>
+          <widget class="QLabel" name="coordinatesClickTargetSectionTitle">
+           <property name="text">
+            <string>Coordinates click target</string>
+           </property>
+           <property name="styleSheet">
+            <string>color: #1f2a44; font-weight: bold;</string>
+           </property>
+          </widget>
+         </item>
+       <item>
+        <widget class="QLabel" name="coordinatesClickTargetDescription">
+         <property name="text">
+          <string>Click this target by coordinates and verify its counter.</string>
+         </property>
+         <property name="wordWrap">
+          <bool>true</bool>
+         </property>
+         <property name="styleSheet">
+          <string>color: #4f5d75;</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="coordinateClickButton">
+         <property name="text">
+          <string>Coordinate target</string>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>220</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>220</width>
+           <height>16777215</height>
+          </size>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="coordinateButtonClickCount">
+         <property name="text">
+          <string>Coordinate: 0</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item>
+     <widget class="QWidget" name="customWidgetSection">
+      <layout class="QVBoxLayout" name="customWidgetLayout">
+       <property name="leftMargin">
+        <number>9</number>
+       </property>
+       <property name="topMargin">
+        <number>9</number>
+       </property>
+       <property name="rightMargin">
+        <number>9</number>
+       </property>
+       <property name="bottomMargin">
+        <number>9</number>
+       </property>
+         <item>
+          <widget class="QLabel" name="customWidgetSectionTitle">
+           <property name="text">
+            <string>Custom widget</string>
+           </property>
+           <property name="styleSheet">
+            <string>color: #1f2a44; font-weight: bold;</string>
+           </property>
+          </widget>
+         </item>
+       <item>
+        <widget class="QLabel" name="customWidgetDescription">
+         <property name="text">
+          <string>This is a custom button class. Click it to change its color.</string>
+         </property>
+         <property name="wordWrap">
+          <bool>true</bool>
+         </property>
+         <property name="styleSheet">
+          <string>color: #4f5d75;</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="testudos::examples::CustomButton" name="customSpyButton">
+         <property name="text">
+          <string>Custom</string>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>220</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>220</width>
+           <height>16777215</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string>background-color: #7b8ba3</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="customButtonColorStatusLabel">
+         <property name="text">
+          <string>Custom button color: #7b8ba3</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item>
+     <widget class="QWidget" name="twinButtonsSection">
+      <layout class="QVBoxLayout" name="twinButtonsLayout">
+       <property name="leftMargin">
+        <number>9</number>
+       </property>
+       <property name="topMargin">
+        <number>9</number>
+       </property>
+       <property name="rightMargin">
+        <number>9</number>
+       </property>
+       <property name="bottomMargin">
+        <number>9</number>
+       </property>
+         <item>
+          <widget class="QLabel" name="twinButtonsSectionTitle">
+           <property name="text">
+            <string>Twin buttons</string>
+           </property>
+           <property name="styleSheet">
+            <string>color: #1f2a44; font-weight: bold;</string>
+           </property>
+          </widget>
+         </item>
+       <item>
+        <widget class="QLabel" name="twinButtonsDescription">
+         <property name="text">
+          <string>Find both twins by objectName and change their colors.</string>
+         </property>
+         <property name="wordWrap">
+          <bool>true</bool>
+         </property>
+         <property name="styleSheet">
+          <string>color: #4f5d75;</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <layout class="QHBoxLayout" name="rowLayout2">
+         <item>
+          <widget class="QPushButton" name="twinByName">
+           <property name="text">
+            <string>Twin by objectName</string>
+           </property>
+           <property name="twinColor" stdset="0">
+            <string>#7b8ba3</string>
+           </property>
+           <property name="minimumSize">
+            <size>
+             <width>240</width>
+             <height>0</height>
+            </size>
+           </property>
+           <property name="maximumSize">
+            <size>
+             <width>240</width>
+             <height>16777215</height>
+            </size>
+           </property>
+           <property name="styleSheet">
+            <string>background-color: #7b8ba3</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="twinById">
+           <property name="text">
+            <string>Twin by id</string>
+           </property>
+           <property name="twinColor" stdset="0">
+            <string>#7b8ba3</string>
+           </property>
+           <property name="minimumSize">
+            <size>
+             <width>220</width>
+             <height>0</height>
+            </size>
+           </property>
+           <property name="maximumSize">
+            <size>
+             <width>220</width>
+             <height>16777215</height>
+            </size>
+           </property>
+           <property name="styleSheet">
+            <string>background-color: #7b8ba3</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <spacer name="rowSpacer1">
+           <property name="orientation">
+            <enum>Qt::Horizontal</enum>
+           </property>
+          </spacer>
+         </item>
+        </layout>
+       </item>
+       <item>
+        <widget class="QLabel" name="twinColorStatusLabel">
+         <property name="text">
+          <string>Color change status: objectName=#7b8ba3, id=#7b8ba3</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>testudos::examples::CustomButton</class>
+   <extends>QPushButton</extends>
+   <header>CustomWidgets.h</header>
+  </customwidget>
+ </customwidgets>
+ <resources/>
+ <connections/>
+</ui>

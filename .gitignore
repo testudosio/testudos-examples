@@ -1,0 +1,8 @@
+# Build output
+build/
+build-*/
+
+# Qt Creator and CMake user files
+*.user
+.qtcreator/
+CMakeUserPresets.json

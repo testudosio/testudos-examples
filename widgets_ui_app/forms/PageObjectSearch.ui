@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>PageObjectSearch</class>
+ <widget class="QScrollArea" name="pageObjectSearch">
+  <property name="widgetResizable">
+   <bool>true</bool>
+  </property>
+  <widget class="QWidget" name="pageObjectSearchContents">
+   <layout class="QVBoxLayout" name="pageObjectSearchLayout">
+    <property name="alignment">
+     <set>Qt::AlignTop</set>
+    </property>
+    <item>
+     <widget class="QWidget" name="typeAndTextLookupTargetsSection">
+      <layout class="QVBoxLayout" name="typeAndTextLookupTargetsLayout">
+       <property name="leftMargin">
+        <number>9</number>
+       </property>
+       <property name="topMargin">
+        <number>9</number>
+       </property>
+       <property name="rightMargin">
+        <number>9</number>
+       </property>
+       <property name="bottomMargin">
+        <number>9</number>
+       </property>
+         <item>
+          <widget class="QLabel" name="typeAndTextLookupTargetsSectionTitle">
+           <property name="text">
+            <string>Type and text lookup targets</string>
+           </property>
+           <property name="styleSheet">
+            <string>color: #1f2a44; font-weight: bold;</string>
+           </property>
+          </widget>
+         </item>
+       <item>
+        <widget class="QLabel" name="typeAndTextLookupTargetsDescription">
+         <property name="text">
+          <string>Use one target to find by type and one to find by visible text.</string>
+         </property>
+         <property name="wordWrap">
+          <bool>true</bool>
+         </property>
+         <property name="styleSheet">
+          <string>color: #4f5d75;</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="okButton">
+         <property name="text">
+          <string>Find by type</string>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>180</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>180</width>
+           <height>16777215</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string>background-color: #7b8ba3</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="testudos::examples::ClickableLabel" name="globalTextLabel">
+         <property name="text">
+          <string>Find By Text</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>180</width>
+           <height>26</height>
+          </size>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>180</width>
+           <height>26</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string>background-color: #7b8ba3; color: #ffffff; border-radius: 4px;</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item>
+     <widget class="QWidget" name="childrenTargetsSection">
+      <layout class="QVBoxLayout" name="childrenTargetsLayout">
+       <property name="leftMargin">
+        <number>9</number>
+       </property>
+       <property name="topMargin">
+        <number>9</number>
+       </property>
+       <property name="rightMargin">
+        <number>9</number>
+       </property>
+       <property name="bottomMargin">
+        <number>9</number>
+       </property>
+         <item>
+          <widget class="QLabel" name="childrenTargetsSectionTitle">
+           <property name="text">
+            <string>Children targets</string>
+           </property>
+           <property name="styleSheet">
+            <string>color: #1f2a44; font-weight: bold;</string>
+           </property>
+          </widget>
+         </item>
+       <item>
+        <widget class="QLabel" name="childrenTargetsDescription">
+         <property name="text">
+          <string>These two labels are direct children of childrenContainer.</string>
+         </property>
+         <property name="wordWrap">
+          <bool>true</bool>
+         </property>
+         <property name="styleSheet">
+          <string>color: #4f5d75;</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QWidget" name="childrenContainer">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>40</height>
+          </size>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>16777215</width>
+           <height>40</height>
+          </size>
+         </property>
+         <layout class="QHBoxLayout" name="rowLayout4">
+          <property name="leftMargin">
+           <number>9</number>
+          </property>
+          <property name="topMargin">
+           <number>9</number>
+          </property>
+          <property name="rightMargin">
+           <number>9</number>
+          </property>
+          <property name="bottomMargin">
+           <number>9</number>
+          </property>
+          <item>
+           <widget class="QLabel" name="childOne">
+            <property name="text">
+             <string>ChildOne (left)</string>
+            </property>
+            <property name="styleSheet">
+             <string>color: #7b8ba3</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="rowSpacer3">
+            <property name="orientation">
+             <enum>Qt::Horizontal</enum>
+            </property>
+           </spacer>
+          </item>
+          <item>
+           <widget class="QLabel" name="childTwo">
+            <property name="text">
+             <string>ChildTwo (right)</string>
+            </property>
+            <property name="styleSheet">
+             <string>color: #7b8ba3</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item>
+     <widget class="QWidget" name="listLikeItemTargetsSection">
+      <layout class="QVBoxLayout" name="listLikeItemTargetsLayout">
+       <property name="leftMargin">
+        <number>9</number>
+       </property>
+       <property name="topMargin">
+        <number>9</number>
+       </property>
+       <property name="rightMargin">
+        <number>9</number>
+       </property>
+       <property name="bottomMargin">
+        <number>9</number>
+       </property>
+         <item>
+          <widget class="QLabel" name="listLikeItemTargetsSectionTitle">
+           <property name="text">
+            <string>List-like item targets</string>
+           </property>
+           <property name="styleSheet">
+            <string>color: #1f2a44; font-weight: bold;</string>
+           </property>
+          </widget>
+         </item>
+       <item>
+        <widget class="QLabel" name="listLikeItemTargetsDescription">
+         <property name="text">
+          <string>Nested labels inside myList are searched by item text.</string>
+         </property>
+         <property name="wordWrap">
+          <bool>true</bool>
+         </property>
+         <property name="styleSheet">
+          <string>color: #4f5d75;</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QWidget" name="myList">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>60</height>
+          </size>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>16777215</width>
+           <height>60</height>
+          </size>
+         </property>
+         <widget class="QLabel" name="itemSettings">
+          <property name="geometry">
+           <rect>
+            <x>4</x>
+            <y>4</y>
+            <width>130</width>
+            <height>18</height>
+           </rect>
+          </property>
+          <property name="text">
+           <string>SettingsCardItem</string>
+          </property>
+          <property name="styleSheet">
+           <string>color: #7b8ba3</string>
+          </property>
+         </widget>
+         <widget class="QLabel" name="itemOther">
+          <property name="geometry">
+           <rect>
+            <x>4</x>
+            <y>24</y>
+            <width>130</width>
+            <height>18</height>
+           </rect>
+          </property>
+          <property name="text">
+           <string>OtherBadgeItem</string>
+          </property>
+          <property name="styleSheet">
+           <string>color: #7b8ba3</string>
+          </property>
+         </widget>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>testudos::examples::ClickableLabel</class>
+   <extends>QLabel</extends>
+   <header>CustomWidgets.h</header>
+  </customwidget>
+ </customwidgets>
+ <resources/>
+ <connections/>
+</ui>
